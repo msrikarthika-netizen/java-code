@@ -1,0 +1,17 @@
+import java.util.*;
+public class FactorialIterative {
+    public static void main(String[] args) {
+        int num = 5; // The number for which to calculate the factorial
+        long factorial = 1; // Use long to handle potentially large results
+
+        // Factorial of 0 is 1, which this loop handles correctly by not running
+        if (num >= 0) {
+            for (int i = 1; i <= num; ++i) {
+                factorial *= i; // Multiply factorial by the current number
+            }
+            System.out.println("Factorial of " + num + " is: " + factorial);
+        } else {
+            System.out.println("Factorial is not defined for negative numbers.");
+        }
+    }
+}
